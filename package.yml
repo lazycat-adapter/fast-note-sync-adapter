@@ -1,5 +1,5 @@
 package: f00700f.fast-note-sync
-version: 3.7.0
+version: 3.7.1
 name: 笔记同步
 author: haierkeys
 license: Apache-2.0
@@ -12,8 +12,7 @@ locales:
   en-US:
     name: Fast Note Sync
     description: >-
-      Sync Obsidian notes across devices with web management, MCP integration,
-      and share links
+      Sync Obsidian notes across devices with web management, MCP integration, and share links
 permissions:
   required:
     - net.internet

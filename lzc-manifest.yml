@@ -56,7 +56,6 @@ application:
         if (password) ctx.flow.set("fnss_pending_password", String(password));
         if (oldPassword) ctx.flow.set("fnss_pending_old_password", String(oldPassword));
         if (newPassword) ctx.flow.set("fnss_pending_new_password", String(newPassword));
-
     # response 阶段: 仅成功时把密码提交到 persist
     - id: fnss-commit-credentials
       auth_required: false
@@ -101,13 +100,13 @@ application:
               $persist: fnss.password
               default: '{{ .U.login_password }}'
             allowPasswordOnly: true
-            autoSubmit: false   # SPA 表单由前端处理, 不抢着提交
-
+            autoSubmit: false # SPA 表单由前端处理, 不抢着提交
 services:
   web:
     # 懒猫 registry 上的作者官方镜像 (已 copy-image 同步)
     # 流水线 copy-image 后改写为官方引用
-    image: registry.lazycat.cloud/aixinyin/haierkeys/fast-note-sync-service:75df5714fd2cd883
+    # upstream: docker.io/haierkeys/fast-note-sync-service:3.7.0@sha256:ae08ae2cccea79ceb05d5aa7bdd75cd03fe4286dbd74a74386e6a2765ecad346
+    image: registry.lazycat.cloud/peter/haierkeys/fast-note-sync-service:b9ad9ed55eef645d
     # 懒猫: setup_script 在 entrypoint 前跑, 用它等 fnss 起来后自动注册初始用户
     # (懒猫原版 entrypoint 是 entrypoint.sh, 跑 binary run)
     setup_script: |
