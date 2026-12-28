@@ -105,8 +105,8 @@ services:
   web:
     # 懒猫 registry 上的作者官方镜像 (已 copy-image 同步)
     # 流水线 copy-image 后改写为官方引用
-    # upstream: docker.io/haierkeys/fast-note-sync-service:3.7.0@sha256:ae08ae2cccea79ceb05d5aa7bdd75cd03fe4286dbd74a74386e6a2765ecad346
-    image: registry.lazycat.cloud/peter/haierkeys/fast-note-sync-service:b9ad9ed55eef645d
+    # upstream: docker.io/haierkeys/fast-note-sync-service:3.7.2@sha256:5d8ca1c61d2feaf8b739b469edc7a9102471b8e712eeb0c7b998c6159baad913
+    image: registry.lazycat.cloud/peter/haierkeys/fast-note-sync-service:3d62e9bd3d3c0d16
     # 懒猫: setup_script 在 entrypoint 前跑, 用它等 fnss 起来后自动注册初始用户
     # (懒猫原版 entrypoint 是 entrypoint.sh, 跑 binary run)
     setup_script: |
