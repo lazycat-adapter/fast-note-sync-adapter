@@ -6,7 +6,7 @@ source:
     revision: a7edda2a3def3964f3ae45ee408dcb57bc3c6381
     tag: 3.7.2
 fingerprint: sha256:d7ca5646057c61d73c507ae017b0bfbf3a2c5ba851f7ac191788dcc7ad49661c
-status: packaged
+status: submitted
 images:
     - id: web
       source_ref: docker.io/haierkeys/fast-note-sync-service:3.7.2@sha256:5d8ca1c61d2feaf8b739b469edc7a9102471b8e712eeb0c7b998c6159baad913
@@ -33,3 +33,17 @@ reviews:
       created_at: 2026-12-25T20:46:31.763Z
       submitted_at: 2026-12-25T20:46:31.880959835Z
       checked_at: 2026-12-26T10:29:05.59431605Z
+    - id: 26804
+      source:
+        kind: git
+        version: 3.7.2
+        ref: refs/tags/3.7.2
+        revision: a7edda2a3def3964f3ae45ee408dcb57bc3c6381
+        tag: 3.7.2
+      fingerprint: sha256:d7ca5646057c61d73c507ae017b0bfbf3a2c5ba851f7ac191788dcc7ad49661c
+      application_version: 3.7.6
+      lpk_sha256: 705773868427da45c6682b0c8d6e872892ae450317646c0f40a2174e796cdd2c
+      status: waiting
+      created_at: 2026-12-30T07:19:17.113Z
+      submitted_at: 2026-12-30T07:19:17.234067572Z
+      checked_at: 2026-12-30T07:19:17.234068082Z
